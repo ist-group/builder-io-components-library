@@ -1,0 +1,29 @@
+{
+  "name": "@components-library/components",
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/main.js"
+    },
+    "./style": "./dist/style.css"
+  },
+  "scripts": {
+    "build": "vue-tsc -b && vite build"
+  },
+  "dependencies": {
+    "vue": "^3.5.17"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "@vue/tsconfig": "^0.7.0",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4",
+    "vite-plugin-dts": "^4.5.4",
+    "vite-plugin-lib-inject-css": "^2.2.2",
+    "vue-tsc": "^2.2.12"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.17"
+  }
+}

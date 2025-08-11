@@ -1,0 +1,16 @@
+{
+  "name": "components-library",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "components",
+    "documentation"
+  ],
+  "scripts": {
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "prettier-plugin-organize-imports": "^4.2.0"
+  }
+}
